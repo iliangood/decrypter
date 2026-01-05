@@ -70,10 +70,12 @@ pub fn fill_space(
     while i < alphabet1.len() {
         res1.push(alphabet1[i]);
         res2.push((alphabet1[i].0, 0f64));
+        i += 1;
     }
     while j < alphabet2.len() {
         res1.push((alphabet2[i].0, 0f64));
         res2.push(alphabet2[i]);
+        j += 1;
     }
     res1.shrink_to_fit();
     res2.shrink_to_fit();
